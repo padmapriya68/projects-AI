@@ -1,0 +1,5 @@
+{
+  "name": "Sentinel AI Firewall",
+  "description": "A Next-Gen AI-powered firewall platform featuring real-time anomaly detection, Zero Trust enforcement, and tamper-evident blockchain logging.",
+  "requestFramePermissions": []
+}
